@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Ebook</title>
+
+    <style>
+        body {
+            background: black;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding-top: 120px;
+        }
+
+        .neon {
+            color: #39ff14; /* Neon green */
+            text-shadow:
+                0 0 5px #39ff14,
+                0 0 10px #39ff14,
+                0 0 20px #39ff14,
+                0 0 40px #00ff00;
+        }
+
+        h1 {
+            font-size: 48px;
+        }
+
+        h2 {
+            font-size: 32px;
+        }
+
+        p {
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="neon">📘 Ebook</h1>
+
+    <h2 class="neon">ИЛҮҮ ХЯЛБАР, ИЛҮҮ ХУРДАН</h2>
+
+    <p class="neon">🚀 БИД СИСТЕМЭЭ САЙЖРУУЛЖ БАЙНА!</p>
+
+</body>
+</html>
